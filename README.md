@@ -4,13 +4,6 @@
 
 Repository lưu notebook phân tích khám phá dữ liệu (EDA), dữ liệu Parquet, tài liệu thuyết minh, slide báo cáo và bảng dự đoán đã xuất. Phương pháp trong báo cáo dùng **LightGBM riêng cho bốn nhóm nhu cầu**, đánh giá bằng **MAPE** trên tháng 12/2025 và dự báo tháng 01/2026.
 
-## Thành viên
-
-| Họ và tên | MSSV |
-| --- | --- |
-| Trần Quang Trường | 24521901 |
-| Hà Xuân Thiện | 24520031 |
-| Đinh Mạnh Hùng | 24520014 |
 
 ## Nội dung repository
 
