@@ -1,0 +1,10 @@
+# EDA notebook
+polars
+matplotlib
+jupyterlab
+ipykernel
+
+# Read Parquet metadata and the exported Pandas submission
+pandas>=2.2
+numpy>=2
+pyarrow
